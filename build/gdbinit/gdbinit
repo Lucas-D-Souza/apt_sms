@@ -1,0 +1,2 @@
+source /home/lucas/repos/apt_sms/build/gdbinit/symbols
+source /home/lucas/repos/apt_sms/build/gdbinit/connect
